@@ -1,5 +1,12 @@
 const projects = [
   {
+    title: "Alor Poth Automation",
+    description:
+      "An automated AI content and video reels pipeline built with n8n, Google Gemini, Supabase, and Telegram Bot API featuring one-click human approval.",
+    technologies: ["n8n", "Node.js", "Google Gemini", "Supabase", "Telegram API", "Creatomate"],
+    status: "Live",
+  },
+  {
     title: "MyVPN",
     description:
       "A Python-based VPN application project focused on networking, backend development, and application architecture.",
