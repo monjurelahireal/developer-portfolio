@@ -777,7 +777,7 @@ export default function Desktop() {
                         <div className="mt-6 grid gap-4 sm:grid-cols-3">
                           {/* Email */}
                           <a
-                            href="https://mail.google.com/mail/?view=cm&fs=1&to=elahireal3@gmail.com"
+                            href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@monjurdigitalagency.dpdns.org"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="group rounded-xl border border-zinc-800 bg-zinc-950 p-5 transition hover:border-emerald-500/50 hover:bg-zinc-900"
@@ -791,7 +791,7 @@ export default function Desktop() {
                             </p>
 
                             <p className="mt-2 break-all text-xs text-zinc-500 group-hover:text-emerald-400">
-                              elahireal3@gmail.com
+                              contact@monjurdigitalagency.dpdns.org
                             </p>
 
                             <p className="mt-2 text-xs text-zinc-600">
