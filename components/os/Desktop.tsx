@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useState } from "react";
 import ProjectsWindow from "./ProjectsWindow";
@@ -67,17 +67,12 @@ export default function Desktop() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#05070a] text-white">
       <div className="relative flex min-h-screen flex-col">
-
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(59,130,246,0.10),transparent_30%),radial-gradient(circle_at_80%_70%,rgba(168,85,247,0.08),transparent_30%)]" />
 
         <div className="relative flex-1 p-8">
-
           {/* Desktop Icons */}
-
           <div className="flex flex-col gap-4">
-
             {/* Projects */}
-
             <button
               type="button"
               onClick={() => setProjectsOpen(true)}
@@ -93,7 +88,6 @@ export default function Desktop() {
             </button>
 
             {/* Terminal */}
-
             <button
               type="button"
               onClick={() => setTerminalOpen(true)}
@@ -109,7 +103,6 @@ export default function Desktop() {
             </button>
 
             {/* System */}
-
             <button
               type="button"
               onClick={() => openSystemPanel("overview")}
@@ -126,7 +119,6 @@ export default function Desktop() {
           </div>
 
           {/* Projects Window */}
-
           {projectsOpen && (
             <div className="absolute inset-0 z-20 flex items-center justify-center bg-black/60 p-8 backdrop-blur-sm">
               <ProjectsWindow
@@ -136,7 +128,6 @@ export default function Desktop() {
           )}
 
           {/* Terminal Window */}
-
           {terminalOpen && (
             <div className="absolute inset-0 z-20 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm">
               <TerminalWindow
@@ -146,18 +137,12 @@ export default function Desktop() {
           )}
 
           {/* System Window */}
-
           {systemOpen && (
             <div className="absolute inset-0 z-20 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm">
-
               <section className="flex h-[min(700px,90vh)] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-zinc-700 bg-[#0b0d12] shadow-2xl">
-
                 {/* Header */}
-
                 <div className="flex shrink-0 items-center justify-between border-b border-zinc-800 bg-zinc-900/90 px-5 py-4">
-
                   <div className="flex items-center gap-3">
-
                     <div className="flex gap-1.5">
                       <span className="h-3 w-3 rounded-full bg-red-500" />
                       <span className="h-3 w-3 rounded-full bg-yellow-500" />
@@ -167,7 +152,6 @@ export default function Desktop() {
                     <span className="text-sm text-zinc-300">
                       System
                     </span>
-
                   </div>
 
                   <button
@@ -177,17 +161,12 @@ export default function Desktop() {
                   >
                     Close
                   </button>
-
                 </div>
 
                 {/* Content */}
-
                 <div className="flex min-h-0 flex-1 flex-col md:flex-row">
-
                   {/* Sidebar */}
-
                   <aside className="w-full shrink-0 border-b border-zinc-800 bg-zinc-950/70 p-3 md:w-56 md:border-b-0 md:border-r">
-
                     <div className="mb-3 px-3 py-2">
                       <p className="text-xs uppercase tracking-widest text-zinc-500">
                         Monjur OS
@@ -199,9 +178,7 @@ export default function Desktop() {
                     </div>
 
                     <nav className="flex gap-1 overflow-x-auto md:flex-col">
-
                       {/* Overview */}
-
                       <button
                         type="button"
                         onClick={() =>
@@ -217,7 +194,6 @@ export default function Desktop() {
                       </button>
 
                       {/* About */}
-
                       <button
                         type="button"
                         onClick={openAbout}
@@ -231,7 +207,6 @@ export default function Desktop() {
                       </button>
 
                       {/* Skills */}
-
                       <button
                         type="button"
                         onClick={() =>
@@ -247,7 +222,6 @@ export default function Desktop() {
                       </button>
 
                       {/* Tech Stack */}
-
                       <button
                         type="button"
                         onClick={() =>
@@ -263,7 +237,6 @@ export default function Desktop() {
                       </button>
 
                       {/* Environment */}
-
                       <button
                         type="button"
                         onClick={() =>
@@ -279,7 +252,6 @@ export default function Desktop() {
                       </button>
 
                       {/* Contact */}
-
                       <button
                         type="button"
                         onClick={() =>
@@ -293,21 +265,15 @@ export default function Desktop() {
                       >
                         Contact
                       </button>
-
                     </nav>
                   </aside>
 
                   {/* Main Panel */}
-
                   <div className="min-h-0 flex-1 overflow-y-auto p-5 md:p-7">
-
                     {/* OVERVIEW */}
-
                     {systemPanel === "overview" && (
                       <div>
-
                         <div className="mb-7">
-
                           <p className="text-sm text-emerald-400">
                             System Online
                           </p>
@@ -322,11 +288,9 @@ export default function Desktop() {
                             skills, technologies, and development
                             information in a desktop-style experience.
                           </p>
-
                         </div>
 
                         <div className="grid gap-4 sm:grid-cols-2">
-
                           <button
                             type="button"
                             onClick={openAbout}
@@ -404,34 +368,31 @@ export default function Desktop() {
                               Development setup and workflow.
                             </p>
                           </button>
-
                         </div>
                       </div>
                     )}
 
                     {/* ABOUT */}
-
                     {systemPanel === "about" && (
                       <div>
-
                         <p className="text-sm text-emerald-400">
                           Profile
                         </p>
 
                         <h1 className="mt-2 text-3xl font-bold">
-                          About Me
+                          Monjur Elahi
                         </h1>
 
-                        <p className="mt-3 text-sm text-zinc-400">
-                          Explore my developer profile and current focus.
+                        <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-400">
+                          Founder &amp; Full-Stack Developer at Monjur
+                          Digital Agency, specializing in modern web
+                          applications, e-commerce platforms, and
+                          AI-powered workflow automation.
                         </p>
 
-                        {aboutDetail === null ? (
-
-                          <div className="mt-6 grid gap-4">
-
+                        {!aboutDetail ? (
+                          <div className="mt-6 grid gap-4 sm:grid-cols-3">
                             {/* Role */}
-
                             <button
                               type="button"
                               onClick={() =>
@@ -444,7 +405,7 @@ export default function Desktop() {
                               </p>
 
                               <p className="mt-2 text-lg font-semibold">
-                                Web Developer
+                                Full-Stack Developer
                               </p>
 
                               <p className="mt-2 text-xs text-zinc-500 group-hover:text-emerald-400">
@@ -453,7 +414,6 @@ export default function Desktop() {
                             </button>
 
                             {/* Focus */}
-
                             <button
                               type="button"
                               onClick={() =>
@@ -466,7 +426,7 @@ export default function Desktop() {
                               </p>
 
                               <p className="mt-2 text-lg font-semibold">
-                                Web Applications
+                                Web &amp; AI Automation
                               </p>
 
                               <p className="mt-2 text-xs text-zinc-500 group-hover:text-blue-400">
@@ -475,7 +435,6 @@ export default function Desktop() {
                             </button>
 
                             {/* Portfolio */}
-
                             <button
                               type="button"
                               onClick={() =>
@@ -484,24 +443,20 @@ export default function Desktop() {
                               className="group rounded-xl border border-zinc-800 bg-zinc-950 p-5 text-left transition hover:border-purple-500/50 hover:bg-zinc-900"
                             >
                               <p className="text-xs uppercase tracking-wider text-zinc-500">
-                                Portfolio
+                                Ecosystem
                               </p>
 
                               <p className="mt-2 text-lg font-semibold">
-                                Monjur OS
+                                Agency &amp; Monjur OS
                               </p>
 
                               <p className="mt-2 text-xs text-zinc-500 group-hover:text-purple-400">
                                 Click to view details →
                               </p>
                             </button>
-
                           </div>
-
                         ) : (
-
                           <div className="mt-6 rounded-2xl border border-zinc-700 bg-zinc-950 p-6">
-
                             <button
                               type="button"
                               onClick={() =>
@@ -513,168 +468,127 @@ export default function Desktop() {
                             </button>
 
                             {/* ROLE DETAIL */}
-
                             {aboutDetail === "role" && (
                               <div>
-
                                 <p className="text-xs uppercase tracking-widest text-emerald-400">
                                   Role
                                 </p>
 
                                 <h2 className="mt-2 text-2xl font-bold">
-                                  Web Developer
+                                  Founder &amp; Full-Stack Developer
                                 </h2>
 
                                 <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-400">
-                                  Focused on building modern web
-                                  applications and interactive user
-                                  interfaces. The goal is to create
-                                  practical, responsive, and useful
-                                  digital experiences.
+                                  Leading Monjur Digital Agency and
+                                  building modern web applications,
+                                  custom e-commerce stores, and
+                                  automated digital systems.
                                 </p>
 
                                 <div className="mt-6 grid gap-3 sm:grid-cols-2">
-
                                   <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4">
                                     <p className="text-xs text-zinc-500">
                                       Primary Area
                                     </p>
 
                                     <p className="mt-1 font-medium">
-                                      Web Development
+                                      Full-Stack &amp; E-Commerce
                                     </p>
                                   </div>
 
                                   <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4">
                                     <p className="text-xs text-zinc-500">
-                                      Interface
+                                      Automation
                                     </p>
 
                                     <p className="mt-1 font-medium">
-                                      Interactive UI
+                                      n8n &amp; AI Bots
                                     </p>
                                   </div>
-
                                 </div>
                               </div>
                             )}
 
                             {/* FOCUS DETAIL */}
-
                             {aboutDetail === "focus" && (
                               <div>
-
                                 <p className="text-xs uppercase tracking-widest text-blue-400">
                                   Focus
                                 </p>
 
                                 <h2 className="mt-2 text-2xl font-bold">
-                                  Web Applications
+                                  Web Apps, E-Commerce &amp; AI Automation
                                 </h2>
 
                                 <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-400">
-                                  Building modern web applications,
-                                  interactive interfaces, and practical
-                                  developer tools. The focus is on
-                                  creating projects that are useful,
-                                  responsive, and easy to explore.
+                                  Building scalable web applications,
+                                  high-converting WooCommerce stores,
+                                  and automated n8n &amp; Telegram AI
+                                  workflows for businesses.
                                 </p>
 
                                 <div className="mt-6 grid gap-3 sm:grid-cols-3">
-
                                   <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4">
                                     <p className="text-xs text-zinc-500">
                                       Development
                                     </p>
 
                                     <p className="mt-1 font-medium">
-                                      Web Apps
+                                      Next.js &amp; WordPress
                                     </p>
                                   </div>
 
                                   <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4">
                                     <p className="text-xs text-zinc-500">
-                                      Interface
+                                      Commerce
                                     </p>
 
                                     <p className="mt-1 font-medium">
-                                      UI / UX
+                                      WooCommerce Stores
                                     </p>
                                   </div>
 
                                   <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4">
                                     <p className="text-xs text-zinc-500">
-                                      Projects
+                                      Automation
                                     </p>
 
                                     <p className="mt-1 font-medium">
-                                      Developer Tools
+                                      n8n &amp; AI Agents
                                     </p>
                                   </div>
-
                                 </div>
                               </div>
                             )}
 
                             {/* PORTFOLIO DETAIL */}
-
                             {aboutDetail === "portfolio" && (
                               <div>
-
                                 <p className="text-xs uppercase tracking-widest text-purple-400">
-                                  Portfolio
+                                  Ecosystem
                                 </p>
 
                                 <h2 className="mt-2 text-2xl font-bold">
-                                  Monjur OS
+                                  Monjur Digital Agency &amp; Monjur OS
                                 </h2>
 
                                 <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-400">
                                   Monjur OS is an interactive developer
-                                  portfolio interface designed as a
-                                  desktop-style experience. It provides
-                                  a different way to explore projects,
-                                  skills, technologies, development
-                                  environment, and contact information.
+                                  portfolio designed as a desktop-style
+                                  experience, showcasing live client
+                                  projects from Monjur Digital Agency
+                                  alongside full-stack applications.
                                 </p>
-
-                                <div className="mt-6 grid gap-3 sm:grid-cols-2">
-
-                                  <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4">
-                                    <p className="text-xs text-zinc-500">
-                                      Interface
-                                    </p>
-
-                                    <p className="mt-1 font-medium">
-                                      Desktop Style
-                                    </p>
-                                  </div>
-
-                                  <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4">
-                                    <p className="text-xs text-zinc-500">
-                                      Technology
-                                    </p>
-
-                                    <p className="mt-1 font-medium">
-                                      Next.js + React
-                                    </p>
-                                  </div>
-
-                                </div>
                               </div>
                             )}
-
                           </div>
                         )}
-
                       </div>
                     )}
 
                     {/* SKILLS */}
-
                     {systemPanel === "skills" && (
                       <div>
-
                         <p className="text-sm text-emerald-400">
                           Expertise
                         </p>
@@ -684,15 +598,12 @@ export default function Desktop() {
                         </h1>
 
                         <div className="mt-6 grid gap-4 sm:grid-cols-2">
-
                           <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-5">
-
                             <h2 className="font-semibold">
-                              Frontend
+                              Frontend &amp; CMS
                             </h2>
 
                             <div className="mt-4 flex flex-wrap gap-2">
-
                               <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
                                 React
                               </span>
@@ -709,45 +620,54 @@ export default function Desktop() {
                                 Tailwind CSS
                               </span>
 
+                              <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
+                                WordPress
+                              </span>
+
+                              <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
+                                Elementor
+                              </span>
                             </div>
                           </div>
 
                           <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-5">
-
                             <h2 className="font-semibold">
-                              Development
+                              Backend, Commerce &amp; AI
                             </h2>
 
                             <div className="mt-4 flex flex-wrap gap-2">
-
                               <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
                                 Python
                               </span>
 
                               <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
-                                Git
+                                WooCommerce
                               </span>
 
                               <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
-                                GitHub
+                                n8n Automation
+                              </span>
+
+                              <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
+                                Telegram AI Bots
                               </span>
 
                               <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
                                 REST APIs
                               </span>
 
+                              <span className="rounded-lg bg-white/5 px-3 py-1.5 text-sm text-zinc-300">
+                                Git &amp; GitHub
+                              </span>
                             </div>
                           </div>
-
                         </div>
                       </div>
                     )}
 
                     {/* TECH STACK */}
-
                     {systemPanel === "stack" && (
                       <div>
-
                         <p className="text-sm text-emerald-400">
                           Technologies
                         </p>
@@ -757,13 +677,13 @@ export default function Desktop() {
                         </h1>
 
                         <div className="mt-6 space-y-3">
-
                           {[
                             ["Framework", "Next.js"],
                             ["UI Library", "React"],
-                            ["Language", "TypeScript"],
+                            ["Language", "TypeScript & Python"],
                             ["Styling", "Tailwind CSS"],
-                            ["Programming", "Python"],
+                            ["CMS & E-Commerce", "WordPress / WooCommerce"],
+                            ["AI & Automation", "n8n / Google Gemini API"],
                             ["Version Control", "Git / GitHub"],
                           ].map(([label, value]) => (
                             <div
@@ -779,16 +699,13 @@ export default function Desktop() {
                               </span>
                             </div>
                           ))}
-
                         </div>
                       </div>
                     )}
 
                     {/* ENVIRONMENT */}
-
                     {systemPanel === "environment" && (
                       <div>
-
                         <p className="text-sm text-emerald-400">
                           Workspace
                         </p>
@@ -798,7 +715,6 @@ export default function Desktop() {
                         </h1>
 
                         <div className="mt-6 grid gap-4 sm:grid-cols-2">
-
                           <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-5">
                             <p className="text-xs uppercase tracking-wider text-zinc-500">
                               Operating System
@@ -821,33 +737,30 @@ export default function Desktop() {
 
                           <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-5">
                             <p className="text-xs uppercase tracking-wider text-zinc-500">
-                              Runtime
+                              Runtime &amp; Package
                             </p>
 
                             <p className="mt-2 text-lg font-semibold">
-                              Node.js
+                              Node.js &amp; npm
                             </p>
                           </div>
 
                           <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-5">
                             <p className="text-xs uppercase tracking-wider text-zinc-500">
-                              Package Manager
+                              Cloud &amp; Hosting
                             </p>
 
                             <p className="mt-2 text-lg font-semibold">
-                              npm
+                              Vercel &amp; cPanel
                             </p>
                           </div>
-
                         </div>
                       </div>
                     )}
 
                     {/* CONTACT */}
-
                     {systemPanel === "contact" && (
                       <div>
-
                         <p className="text-sm text-emerald-400">
                           Communication
                         </p>
@@ -857,14 +770,12 @@ export default function Desktop() {
                         </h1>
 
                         <p className="mt-3 max-w-2xl text-sm leading-6 text-zinc-400">
-                          Connect with me through email or professional
-                          platforms.
+                          Connect with me through email, GitHub, or my
+                          official digital agency website.
                         </p>
 
                         <div className="mt-6 grid gap-4 sm:grid-cols-3">
-
                           {/* Email */}
-
                           <a
                             href="https://mail.google.com/mail/?view=cm&fs=1&to=elahireal3@gmail.com"
                             target="_blank"
@@ -889,7 +800,6 @@ export default function Desktop() {
                           </a>
 
                           {/* GitHub */}
-
                           <a
                             href="https://github.com/monjurelahireal"
                             target="_blank"
@@ -913,42 +823,42 @@ export default function Desktop() {
                             </p>
                           </a>
 
-                          {/* LinkedIn */}
-
-                          <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-5">
-
+                          {/* Agency Website */}
+                          <a
+                            href="https://dpdns.org"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group rounded-xl border border-zinc-800 bg-zinc-950 p-5 transition hover:border-purple-500/50 hover:bg-zinc-900"
+                          >
                             <p className="text-xs uppercase tracking-wider text-zinc-500">
-                              LinkedIn
+                              Agency
                             </p>
 
                             <p className="mt-2 text-lg font-semibold text-white">
-                              LinkedIn Profile
+                              Monjur Digital Agency
                             </p>
 
-                            <p className="mt-2 text-xs text-zinc-500">
-                              LinkedIn URL not added yet
+                            <p className="mt-2 break-all text-xs text-zinc-500 group-hover:text-purple-400">
+                              monjurdigitalagency.dpdns.org
                             </p>
 
-                          </div>
-
+                            <p className="mt-2 text-xs text-zinc-600">
+                              Click to visit website
+                            </p>
+                          </a>
                         </div>
                       </div>
                     )}
-
                   </div>
                 </div>
               </section>
             </div>
           )}
-
         </div>
 
         {/* Bottom Bar */}
-
         <footer className="relative flex h-16 items-center justify-between border-t border-white/10 bg-zinc-950/90 px-6 backdrop-blur-xl">
-
           <div className="flex items-center gap-3">
-
             <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/5 font-bold">
               M
             </div>
@@ -956,15 +866,12 @@ export default function Desktop() {
             <span className="text-sm font-semibold">
               Monjur OS
             </span>
-
           </div>
 
-          <span className="text-sm text-zinc-400">
+          <div className="text-sm text-zinc-400">
             {time}
-          </span>
-
+          </div>
         </footer>
-
       </div>
     </main>
   );
